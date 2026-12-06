@@ -39,4 +39,4 @@
 *.xdv
 /calkit.sty
 # <<< calkit latex aux files <<<
-/paper.pdf
+/main.pdf
