@@ -46,7 +46,7 @@ pipeline:
           storage: git
     build-paper:
       kind: latex
-      target_path: paper/paper.tex
+      target_path: paper/main.tex
       environment: tex
 
 datasets:
@@ -68,7 +68,7 @@ tables:
     stage: analyze-data
 
 publications:
-  - path: paper/paper.pdf
+  - path: paper/main.pdf
     kind: journal-article
     title: Voltage measurements
     description: A short paper presenting the plot.
@@ -76,4 +76,4 @@ publications:
 
 showcase:
   - figure: figures/plot.png
-  - publication: paper/paper.pdf
+  - publication: paper/main.pdf

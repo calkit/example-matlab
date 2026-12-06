@@ -1,3 +1,3 @@
 function myfunction()
-    disp('Hello, MATLAB!');
+    disp('Hello, World!');
 end

@@ -38,12 +38,12 @@
     }
   },
   "build-paper": {
-    "start_time": "2026-12-06T04:05:50.642000",
-    "end_time": "2026-12-06T04:05:52.627000",
+    "start_time": "2026-12-06T04:17:12.973000",
+    "end_time": "2026-12-06T04:17:13.874000",
     "environment": "tex",
-    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
+    "git_rev": "4aee722fa1ceb65fa66af3d77fd4b7e7640c9cd4",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:7e27d45c3c51829480907d3f06bffe3500e56e80be160a1a0118992df77110d5",
+    "dvc_lock_hash": "sha256:5278dba97a3ff76e09d6975ddeab38e005166f45145899bb5c769f881a606186",
     "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
     "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
     "system": {

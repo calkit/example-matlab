@@ -53,8 +53,8 @@ stages:
       size: 190
     - path: src/myfunction.m
       hash: md5
-      md5: 8b13f49b4fce44bba9cc8f9cf1e50991
-      size: 54
+      md5: 84a5dc7525d6297428329a1a79c8ac87
+      size: 53
     outs:
     - path: data/raw/data.parquet
       hash: md5
@@ -77,7 +77,7 @@ stages:
       md5: 074a6771582255a621b5fda8cb2cc2d3
       size: 5082
   build-paper:
-    cmd: calkit latex build -e tex --no-check paper/paper.tex
+    cmd: calkit latex build -e tex --no-check paper/main.tex
     deps:
     - path: .calkit/env-locks/tex.json
       hash: md5
@@ -95,7 +95,7 @@ stages:
       hash: md5
       md5: 9d9f6ecac3d2cecffeb9aa62bfb2f07d
       size: 13531
-    - path: paper/paper.tex
+    - path: paper/main.tex
       hash: md5
       md5: 1f61c038617e5dbd73afd0132884c3c7
       size: 1156
@@ -108,7 +108,7 @@ stages:
       md5: c47e28d9516e5100388c2ca81c2ae3f8
       size: 201
     outs:
-    - path: paper/paper.pdf
+    - path: paper/main.pdf
       hash: md5
       md5: a6a62c745b8a8f404b3cfdadd86c4d1b
       size: 128964
@@ -157,8 +157,8 @@ stages:
       size: 190
     - path: src/myfunction.m
       hash: md5
-      md5: 8b13f49b4fce44bba9cc8f9cf1e50991
-      size: 54
+      md5: 84a5dc7525d6297428329a1a79c8ac87
+      size: 53
     outs:
     - path: .calkit/detected-inputs/collect-data.json
       hash: md5
