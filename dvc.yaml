@@ -36,9 +36,6 @@ stages:
       - tables/summary.csv:
           cache: false
           persist: false
-      - tables/summary.tex:
-          cache: false
-          persist: false
     desc: Automatically generated from the 'analyze-data' stage in calkit.yaml.
       Changes made here will be overwritten.
   build-paper:
@@ -48,7 +45,7 @@ stages:
       - .calkit/env-locks/tex.json
       - results/stats.json
       - figures/plot.png
-      - tables/summary.tex
+      - tables/summary.csv
       - paper/calkit.sty
       - paper/_calkit/values.tex
     outs:

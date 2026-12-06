@@ -1,13 +1,13 @@
 {
   "analyze-data": {
-    "start_time": "2026-12-06T03:16:22.056000",
-    "end_time": "2026-12-06T03:16:29.109000",
+    "start_time": "2026-12-06T14:07:13.139000",
+    "end_time": "2026-12-06T14:07:20.048000",
     "environment": "matlab",
-    "git_rev": "d5b200f42f56c51946d93c8cf9d2a297374abeca",
+    "git_rev": "94a814a9335dd2b85f7c099015b5dacd41ca4c07",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:fa51aa49b1abba0506bb330af6ced5dbc12f7437fcb8ddc7c257cb4aa2156f13",
-    "calkit_version": "0.55.2.dev14+gd183bcab8",
-    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "dvc_lock_hash": "sha256:dbaaaabd65eab5d06751c194bdbf9d64ed15e080d9961de44e182098b75a481b",
+    "calkit_version": "0.55.2.dev19+g3e0ffa18c",
+    "calkit_git_rev": "3e0ffa18c9b8e61850b2d41c2883e459041c1a6f",
     "system": {
       "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
       "os": "Darwin",
@@ -19,21 +19,22 @@
     }
   },
   "build-paper": {
-    "start_time": "2026-12-06T04:05:51.385000",
-    "end_time": "2026-12-06T04:05:52.294000",
+    "start_time": "2026-12-06T14:07:01.862000",
+    "end_time": "2026-12-06T14:07:02.730000",
     "environment": "tex",
-    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
-    "git_dirty": false,
-    "dvc_lock_hash": "sha256:79fbfd42ab13a9d4bd2d726d35b4a7abde31dc3a38c8843be3df91f87ba25ef2",
-    "calkit_version": "0.55.1",
+    "git_rev": "94a814a9335dd2b85f7c099015b5dacd41ca4c07",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:c78f686dae1cc4998e5fa7c4258afa1f6e8dd34beacb4a1c30b348206fd35ea3",
+    "calkit_version": "0.55.2.dev19+g3e0ffa18c",
+    "calkit_git_rev": "3e0ffa18c9b8e61850b2d41c2883e459041c1a6f",
     "system": {
-      "machine_id": "88bf76acbc8c4b1db5b59f7a17812259",
-      "os": "Linux",
-      "os_version": "7.0.0-1020-azure",
-      "machine": "x86_64",
-      "processor": "",
-      "cpu_count": 4,
-      "memory_gb": 15.6
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
     }
   },
   "collect-data": {
