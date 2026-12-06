@@ -145,7 +145,7 @@ stages:
       md5: c47e28d9516e5100388c2ca81c2ae3f8
       size: 201
   collect-data/detect-inputs:
-    cmd: calkit detect-inputs collect-data --key eb418b03a8ac
+    cmd: calkit detect stage-inputs collect-data --key eb418b03a8ac
     deps:
     - path: .calkit/env-locks/matlab.json
       hash: md5
@@ -165,7 +165,7 @@ stages:
       md5: d5eb046189c807ed9086ca1a2d8bc758
       size: 45
   plot-data/detect-inputs:
-    cmd: calkit detect-inputs plot-data --key 2d3bd9076856
+    cmd: calkit detect stage-inputs plot-data --key 2d3bd9076856
     deps:
     - path: .calkit/env-locks/matlab.json
       hash: md5
@@ -185,7 +185,7 @@ stages:
       md5: 811679c61f2e813bcbe4c99641ff96b6
       size: 50
   analyze-data/detect-inputs:
-    cmd: calkit detect-inputs analyze-data --key 65c91b7e179a
+    cmd: calkit detect stage-inputs analyze-data --key 65c91b7e179a
     deps:
     - path: .calkit/env-locks/matlab.json
       hash: md5

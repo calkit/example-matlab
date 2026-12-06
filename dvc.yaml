@@ -1,6 +1,6 @@
 stages:
   collect-data/detect-inputs:
-    cmd: calkit detect-inputs collect-data --key eb418b03a8ac
+    cmd: calkit detect stage-inputs collect-data --key eb418b03a8ac
     deps:
       - scripts/collect_data.m
       - .calkit/env-locks/matlab.json
@@ -25,7 +25,7 @@ stages:
     desc: Automatically generated from the 'collect-data' stage in calkit.yaml.
       Changes made here will be overwritten.
   plot-data/detect-inputs:
-    cmd: calkit detect-inputs plot-data --key 2d3bd9076856
+    cmd: calkit detect stage-inputs plot-data --key 2d3bd9076856
     deps:
       - scripts/plot_data.m
       - .calkit/env-locks/matlab.json
@@ -50,7 +50,7 @@ stages:
     desc: Automatically generated from the 'plot-data' stage in calkit.yaml.
       Changes made here will be overwritten.
   analyze-data/detect-inputs:
-    cmd: calkit detect-inputs analyze-data --key 65c91b7e179a
+    cmd: calkit detect stage-inputs analyze-data --key 65c91b7e179a
     deps:
       - scripts/analyze_data.m
       - .calkit/env-locks/matlab.json
