@@ -89,8 +89,8 @@ stages:
       size: 13531
     - path: paper/paper.tex
       hash: md5
-      md5: 7e60b49237e4c0c89521022e7c00cb64
-      size: 1145
+      md5: 1f61c038617e5dbd73afd0132884c3c7
+      size: 1156
     - path: results/stats.json
       hash: md5
       md5: 9605d0f8c1dd4caf7d021560e17106e2
@@ -102,8 +102,8 @@ stages:
     outs:
     - path: paper/paper.pdf
       hash: md5
-      md5: b8194986243b55e52f241c183f6bcdc8
-      size: 127855
+      md5: a6a62c745b8a8f404b3cfdadd86c4d1b
+      size: 128964
   analyze-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/analyze_data.m');"
     deps:
