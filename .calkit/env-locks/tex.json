@@ -1,11 +1,20 @@
 {
-  "added": [],
+  "added": [
+    "amsmath",
+    "siunitx",
+    "tools"
+  ],
   "lock_format": 1,
   "packages": {
     "amsfonts": {
       "revision": 77677,
       "sha512": "6f60ae687e26b34e0335565453246a8850fd1a254213ca2adfdc281ef2496cf291f04ebfde2966b01e9e57d98e13dffac4122ad1b3c9a48d381f918eb52f9336",
       "size": 3626288
+    },
+    "amsmath": {
+      "revision": 78116,
+      "sha512": "45d5b1dfb9e80394c331b727117d84fc12bb1a4a9c0b934f2dff29bdf84d9d0ff30557e0cbdde479461c579a3accb86c47c44661108871a744191291fdf7df1d",
+      "size": 31636
     },
     "babel": {
       "revision": 77821,
@@ -412,6 +421,11 @@
       "sha512": "797e0566127d23302d5713031b7edc0a8dd8041b0911219c1a5d80e91a49ec80b59fbe2f7ed16253b8976a52f045ae0878807a4eab1913314e91de12f9bd26d8",
       "size": 29116
     },
+    "siunitx": {
+      "revision": 77677,
+      "sha512": "afe4f4b3158ef486d60fabac498a12318df5eb11c9e98c8ff680e432717794fd67649ef5c15eea0cf09c011a5e910ed1520fe8ef4051b71b91bd85c53d809a92",
+      "size": 69220
+    },
     "tex-ini-files": {
       "revision": 73863,
       "sha512": "4f7e5478e1037d28237567cdd10ecbb59758e1b309662e29a30bc3ef7e8b1a38c7ce80c54e48ddfef497db4a5016b2ec96889be1587f67f6630b883759d9463e",
@@ -446,6 +460,11 @@
       "revision": 74256,
       "sha512": "a705a82293a5582421d8e0d2b173bee4a201c5a7b7734e824600ec659f2ff739b828f74c595e87daf28932c16b7b94ae9b5bfd5e2c704d0000498213a963830e",
       "size": 12277884
+    },
+    "tools": {
+      "revision": 76708,
+      "sha512": "83d87be518e6634c4b62bc5683c2c3618999c92b234f66c74ef836552348a186dc8dd8969885b8562bfc579bf2b871f0e2474c3848981a743fe2a247dd2cee42",
+      "size": 47548
     },
     "unicode-data": {
       "revision": 76413,

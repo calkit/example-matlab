@@ -34,6 +34,19 @@ pipeline:
       outputs:
         - path: figures/plot.png
           storage: dvc
+    analyze-data:
+      kind: matlab-script
+      script_path: scripts/analyze_data.m
+      environment: matlab
+      inputs:
+        - data/raw/data.parquet
+      outputs:
+        - path: results/stats.json
+          storage: git
+        - path: tables/summary.csv
+          storage: git
+        - path: tables/summary.tex
+          storage: git
     build-paper:
       kind: latex
       target_path: paper/paper.tex
@@ -50,6 +63,12 @@ figures:
     title: The plot
     description: The plot.
     stage: plot-data
+
+tables:
+  - path: tables/summary.csv
+    title: Samples by voltage range
+    description: How many samples fall in each voltage range.
+    stage: analyze-data
 
 publications:
   - path: paper/paper.pdf

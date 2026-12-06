@@ -1,6 +1,7 @@
 \documentclass{article}
 
 \usepackage{graphicx}
+\usepackage{calkit}
 
 \title{Voltage measurements}
 \author{Calkit}
@@ -13,19 +14,32 @@
 \section{Introduction}
 
 This paper shows how a LaTeX document can be built in the same pipeline
-as the MATLAB scripts that make its figures.
-When the data or the plotting script changes, running the pipeline makes
-a new figure and rebuilds the paper with it.
+as the MATLAB scripts that make its figures, tables, and numbers.
+When the data or a script changes, running the pipeline remakes them and
+rebuilds the paper with them.
 
 \section{Results}
 
-Figure~\ref{fig:plot} shows the voltage measured in each sample.
+We measured the voltage of \ckvalue[d]{results/stats.json}{n_samples}
+samples, shown in Figure~\ref{fig:plot}.
+The mean voltage was \ckvalue[.3f]{results/stats.json}{mean_voltage}~V,
+with a standard deviation of
+\ckvalue[.3f]{results/stats.json}{std_voltage}~V,
+and the highest was \ckvalue[.3f]{results/stats.json}{max_voltage}~V.
+Table~\ref{tab:summary} shows how many samples fall in each voltage range.
 
 \begin{figure}[h]
   \centering
-  \includegraphics[width=0.8\textwidth]{../figures/plot.png}
+  \ckfigure[width=0.8\textwidth]{figures/plot.png}
   \caption{Voltage of each sample.}
   \label{fig:plot}
 \end{figure}
+
+\begin{table}[h]
+  \centering
+  \caption{Samples by voltage range.}
+  \label{tab:summary}
+  \cktable{tables/summary.tex}
+\end{table}
 
 \end{document}

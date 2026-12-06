@@ -23,12 +23,34 @@ stages:
           persist: false
     desc: Automatically generated from the 'plot-data' stage in calkit.yaml.
       Changes made here will be overwritten.
+  analyze-data:
+    cmd: calkit xenv -n matlab --no-check -- "run('scripts/analyze_data.m');"
+    deps:
+      - scripts/analyze_data.m
+      - data/raw/data.parquet
+      - .calkit/env-locks/matlab.json
+    outs:
+      - results/stats.json:
+          cache: false
+          persist: false
+      - tables/summary.csv:
+          cache: false
+          persist: false
+      - tables/summary.tex:
+          cache: false
+          persist: false
+    desc: Automatically generated from the 'analyze-data' stage in calkit.yaml.
+      Changes made here will be overwritten.
   build-paper:
     cmd: calkit latex build -e tex --no-check paper/paper.tex
     deps:
       - paper/paper.tex
       - .calkit/env-locks/tex.json
+      - results/stats.json
       - figures/plot.png
+      - tables/summary.tex
+      - paper/calkit.sty
+      - paper/_calkit/values.tex
     outs:
       - paper/paper.pdf
     desc: Automatically generated from the 'build-paper' stage in calkit.yaml.

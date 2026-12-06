@@ -1,11 +1,30 @@
 {
-  "build-paper": {
-    "start_time": "2026-12-06T03:12:32.550000",
-    "end_time": "2026-12-06T03:12:33.591000",
-    "environment": "tex",
-    "git_rev": "a01911ba465c9cc5d250021c577662fd4cd54984",
+  "analyze-data": {
+    "start_time": "2026-12-06T03:16:22.056000",
+    "end_time": "2026-12-06T03:16:29.109000",
+    "environment": "matlab",
+    "git_rev": "d5b200f42f56c51946d93c8cf9d2a297374abeca",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:bc1baab1a1aa99a932759d00bd590184b53346479b24a65c5d2ec0f723f10cd0",
+    "dvc_lock_hash": "sha256:fa51aa49b1abba0506bb330af6ced5dbc12f7437fcb8ddc7c257cb4aa2156f13",
+    "calkit_version": "0.55.2.dev14+gd183bcab8",
+    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  },
+  "build-paper": {
+    "start_time": "2026-12-06T03:16:29.109000",
+    "end_time": "2026-12-06T03:16:31.158000",
+    "environment": "tex",
+    "git_rev": "d5b200f42f56c51946d93c8cf9d2a297374abeca",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:ba4c0b5d8325d9feccbd3d74594d6fb46f787d643916e5a35fdd04ef08fcfc22",
     "calkit_version": "0.55.2.dev14+gd183bcab8",
     "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
     "system": {
