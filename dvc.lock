@@ -13,8 +13,12 @@ stages:
       md5: 0b2be6aa89192942ea0e1263f9f7e55c
       size: 384
   plot-data:
-    cmd: matlab -batch "run('scripts/plot_data.m');"
+    cmd: calkit xenv -n matlab --no-check -- "run('scripts/plot_data.m');"
     deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 97b59ed5533263e42c6c0405b728f676
+      size: 222
     - path: data/raw/data.parquet
       hash: md5
       md5: 69f8e2d950d29dc34ce8b1ce944c637c
@@ -26,15 +30,19 @@ stages:
     outs:
     - path: figures/plot.png
       hash: md5
-      md5: 5eb557590809f95054078fd7897ed596
-      size: 68396
+      md5: 4bf2627fc68e1e8490e6e5d73942c2ec
+      size: 68741
   collect-data:
-    cmd: matlab -batch "run('scripts/collect_data.m');"
+    cmd: calkit xenv -n matlab --no-check -- "run('scripts/collect_data.m');"
     deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 97b59ed5533263e42c6c0405b728f676
+      size: 222
     - path: scripts/collect_data.m
       hash: md5
-      md5: 698569e0ca9128c52f0dec553a9badd1
-      size: 210
+      md5: 28569484cf1e1d0da9371f20e173f80d
+      size: 190
     - path: src/myfunction.m
       hash: md5
       md5: 84a5dc7525d6297428329a1a79c8ac87
@@ -45,16 +53,38 @@ stages:
       md5: 69f8e2d950d29dc34ce8b1ce944c637c
       size: 9853
   _check_env_matlab:
-    cmd: calkit check matlab-env --name matlab --output .calkit/env-locks/matlab.json
+    cmd: calkit check matlab-env --name matlab --output 
+      .calkit/env-locks/matlab.json
     outs:
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 71c8f7b71fac0c8a028a0b11a25cb685
       size: 806
   _check-env-matlab:
-    cmd: calkit check matlab-env --name matlab --output .calkit/env-locks/matlab.json
+    cmd: calkit check matlab-env --name matlab --output 
+      .calkit/env-locks/matlab.json
     outs:
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 074a6771582255a621b5fda8cb2cc2d3
       size: 5082
+  build-paper:
+    cmd: calkit latex build -e tex --no-check paper/paper.tex
+    deps:
+    - path: .calkit/env-locks/tex.json
+      hash: md5
+      md5: e5214469704207a52b627cbb185cdd51
+      size: 20640
+    - path: figures/plot.png
+      hash: md5
+      md5: 4bf2627fc68e1e8490e6e5d73942c2ec
+      size: 68741
+    - path: paper/paper.tex
+      hash: md5
+      md5: b50499dee012d813d605f444b359f5da
+      size: 653
+    outs:
+    - path: paper/paper.pdf
+      hash: md5
+      md5: 9935cebd167b115c7dfd64018fad0eeb
+      size: 116817

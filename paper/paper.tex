@@ -1,0 +1,31 @@
+\documentclass{article}
+
+\usepackage{graphicx}
+
+\title{Voltage measurements}
+\author{Calkit}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+This paper shows how a LaTeX document can be built in the same pipeline
+as the MATLAB scripts that make its figures.
+When the data or the plotting script changes, running the pipeline makes
+a new figure and rebuilds the paper with it.
+
+\section{Results}
+
+Figure~\ref{fig:plot} shows the voltage measured in each sample.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.8\textwidth]{../figures/plot.png}
+  \caption{Voltage of each sample.}
+  \label{fig:plot}
+\end{figure}
+
+\end{document}

@@ -1,0 +1,59 @@
+{
+  "build-paper": {
+    "start_time": "2026-12-06T03:12:32.550000",
+    "end_time": "2026-12-06T03:12:33.591000",
+    "environment": "tex",
+    "git_rev": "a01911ba465c9cc5d250021c577662fd4cd54984",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:bc1baab1a1aa99a932759d00bd590184b53346479b24a65c5d2ec0f723f10cd0",
+    "calkit_version": "0.55.2.dev14+gd183bcab8",
+    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  },
+  "collect-data": {
+    "start_time": "2026-12-06T03:12:09.535000",
+    "end_time": "2026-12-06T03:12:18.556000",
+    "environment": "matlab",
+    "git_rev": "a01911ba465c9cc5d250021c577662fd4cd54984",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:845133628bf42b9b7b14ace3a2b391bfcc7c73886d0704bd1eb26bdf12f6724c",
+    "calkit_version": "0.55.2.dev14+gd183bcab8",
+    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  },
+  "plot-data": {
+    "start_time": "2026-12-06T03:12:18.556000",
+    "end_time": "2026-12-06T03:12:32.550000",
+    "environment": "matlab",
+    "git_rev": "a01911ba465c9cc5d250021c577662fd4cd54984",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:114e6a60d34e816e26706df272c260441d8a06d0a97a3a099374852addb2ba81",
+    "calkit_version": "0.55.2.dev14+gd183bcab8",
+    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  }
+}
