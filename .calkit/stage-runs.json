@@ -1,13 +1,32 @@
 {
   "analyze-data": {
-    "start_time": "2026-12-06T03:16:22.056000",
-    "end_time": "2026-12-06T03:16:29.109000",
+    "start_time": "2026-12-06T04:05:42.680000",
+    "end_time": "2026-12-06T04:05:50.642000",
     "environment": "matlab",
-    "git_rev": "d5b200f42f56c51946d93c8cf9d2a297374abeca",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:fa51aa49b1abba0506bb330af6ced5dbc12f7437fcb8ddc7c257cb4aa2156f13",
-    "calkit_version": "0.55.2.dev14+gd183bcab8",
-    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "dvc_lock_hash": "sha256:051629f9075464c7c7d52ddc26ae8ee54e66f97ee3fa18adf18235426230517f",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  },
+  "analyze-data/detect-inputs": {
+    "start_time": "2026-12-06T04:05:34.493000",
+    "end_time": "2026-12-06T04:05:42.680000",
+    "environment": "_system",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:d664a38319264532248513d0c26e0dd81366a3714913c0ae8f175a721d38a0b5",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
     "system": {
       "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
       "os": "Darwin",
@@ -19,14 +38,14 @@
     }
   },
   "build-paper": {
-    "start_time": "2026-12-06T03:16:29.109000",
-    "end_time": "2026-12-06T03:16:31.158000",
+    "start_time": "2026-12-06T04:05:50.642000",
+    "end_time": "2026-12-06T04:05:52.627000",
     "environment": "tex",
-    "git_rev": "d5b200f42f56c51946d93c8cf9d2a297374abeca",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:ba4c0b5d8325d9feccbd3d74594d6fb46f787d643916e5a35fdd04ef08fcfc22",
-    "calkit_version": "0.55.2.dev14+gd183bcab8",
-    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "dvc_lock_hash": "sha256:7e27d45c3c51829480907d3f06bffe3500e56e80be160a1a0118992df77110d5",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
     "system": {
       "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
       "os": "Darwin",
@@ -38,14 +57,33 @@
     }
   },
   "collect-data": {
-    "start_time": "2026-12-06T03:12:09.535000",
-    "end_time": "2026-12-06T03:12:18.556000",
+    "start_time": "2026-12-06T04:06:23.737000",
+    "end_time": "2026-12-06T04:06:30.281000",
     "environment": "matlab",
-    "git_rev": "a01911ba465c9cc5d250021c577662fd4cd54984",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:845133628bf42b9b7b14ace3a2b391bfcc7c73886d0704bd1eb26bdf12f6724c",
-    "calkit_version": "0.55.2.dev14+gd183bcab8",
-    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "dvc_lock_hash": "sha256:43abb2c015ef6f70a8a6b8ad03465122872577ad31a6e267f962df3cf57a863f",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  },
+  "collect-data/detect-inputs": {
+    "start_time": "2026-12-06T04:06:15.885000",
+    "end_time": "2026-12-06T04:06:23.737000",
+    "environment": "_system",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:1988da9b0803201daf5045c4b37ff68e4695e05bce37481654f9b8824933aed5",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
     "system": {
       "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
       "os": "Darwin",
@@ -57,14 +95,33 @@
     }
   },
   "plot-data": {
-    "start_time": "2026-12-06T03:12:18.556000",
-    "end_time": "2026-12-06T03:12:32.550000",
+    "start_time": "2026-12-06T04:05:21.411000",
+    "end_time": "2026-12-06T04:05:34.493000",
     "environment": "matlab",
-    "git_rev": "a01911ba465c9cc5d250021c577662fd4cd54984",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
     "git_dirty": true,
-    "dvc_lock_hash": "sha256:114e6a60d34e816e26706df272c260441d8a06d0a97a3a099374852addb2ba81",
-    "calkit_version": "0.55.2.dev14+gd183bcab8",
-    "calkit_git_rev": "d183bcab891c93ecf5eeb16895c7f708972f2cbb",
+    "dvc_lock_hash": "sha256:87d2b9c748aeee103b75d872a5f80ffa542708c1b8df314a9b959509f7c91ad7",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
+    "system": {
+      "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
+      "os": "Darwin",
+      "os_version": "27.2.0",
+      "machine": "arm64",
+      "processor": "arm",
+      "cpu_count": 10,
+      "memory_gb": 64.0
+    }
+  },
+  "plot-data/detect-inputs": {
+    "start_time": "2026-12-06T04:05:13.524000",
+    "end_time": "2026-12-06T04:05:21.411000",
+    "environment": "_system",
+    "git_rev": "410536fd66f576d1d7aa86bbe1127850d630c4dd",
+    "git_dirty": true,
+    "dvc_lock_hash": "sha256:d8beddec2f0ced7d630164180f279d66f7f45b5020f5b4b5ff053690878f9758",
+    "calkit_version": "0.55.2.dev17+gd86b2f333.d20261206",
+    "calkit_git_rev": "d86b2f3334da5f1d3d5799b784f9b84b2b382cea",
     "system": {
       "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",
       "os": "Darwin",

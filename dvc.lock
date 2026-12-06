@@ -15,6 +15,10 @@ stages:
   plot-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/plot_data.m');"
     deps:
+    - path: .calkit/detected-inputs/plot-data.json
+      hash: md5
+      md5: 811679c61f2e813bcbe4c99641ff96b6
+      size: 50
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 97b59ed5533263e42c6c0405b728f676
@@ -30,11 +34,15 @@ stages:
     outs:
     - path: figures/plot.png
       hash: md5
-      md5: 4bf2627fc68e1e8490e6e5d73942c2ec
+      md5: 3ca8dcb7fe8e2296541ae46f56fd9111
       size: 68741
   collect-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/collect_data.m');"
     deps:
+    - path: .calkit/detected-inputs/collect-data.json
+      hash: md5
+      md5: d5eb046189c807ed9086ca1a2d8bc758
+      size: 45
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 97b59ed5533263e42c6c0405b728f676
@@ -45,8 +53,8 @@ stages:
       size: 190
     - path: src/myfunction.m
       hash: md5
-      md5: 84a5dc7525d6297428329a1a79c8ac87
-      size: 53
+      md5: 8b13f49b4fce44bba9cc8f9cf1e50991
+      size: 54
     outs:
     - path: data/raw/data.parquet
       hash: md5
@@ -77,7 +85,7 @@ stages:
       size: 21334
     - path: figures/plot.png
       hash: md5
-      md5: 4bf2627fc68e1e8490e6e5d73942c2ec
+      md5: 3ca8dcb7fe8e2296541ae46f56fd9111
       size: 68741
     - path: paper/_calkit/values.tex
       hash: md5
@@ -89,8 +97,8 @@ stages:
       size: 13531
     - path: paper/paper.tex
       hash: md5
-      md5: 7e60b49237e4c0c89521022e7c00cb64
-      size: 1145
+      md5: 1f61c038617e5dbd73afd0132884c3c7
+      size: 1156
     - path: results/stats.json
       hash: md5
       md5: 9605d0f8c1dd4caf7d021560e17106e2
@@ -102,11 +110,15 @@ stages:
     outs:
     - path: paper/paper.pdf
       hash: md5
-      md5: b8194986243b55e52f241c183f6bcdc8
-      size: 127855
+      md5: a6a62c745b8a8f404b3cfdadd86c4d1b
+      size: 128964
   analyze-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/analyze_data.m');"
     deps:
+    - path: .calkit/detected-inputs/analyze-data.json
+      hash: md5
+      md5: 811679c61f2e813bcbe4c99641ff96b6
+      size: 50
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 97b59ed5533263e42c6c0405b728f676
@@ -132,3 +144,63 @@ stages:
       hash: md5
       md5: c47e28d9516e5100388c2ca81c2ae3f8
       size: 201
+  collect-data/detect-inputs:
+    cmd: calkit detect-inputs collect-data --key eb418b03a8ac
+    deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 97b59ed5533263e42c6c0405b728f676
+      size: 222
+    - path: scripts/collect_data.m
+      hash: md5
+      md5: 28569484cf1e1d0da9371f20e173f80d
+      size: 190
+    - path: src/myfunction.m
+      hash: md5
+      md5: 8b13f49b4fce44bba9cc8f9cf1e50991
+      size: 54
+    outs:
+    - path: .calkit/detected-inputs/collect-data.json
+      hash: md5
+      md5: d5eb046189c807ed9086ca1a2d8bc758
+      size: 45
+  plot-data/detect-inputs:
+    cmd: calkit detect-inputs plot-data --key 2d3bd9076856
+    deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 97b59ed5533263e42c6c0405b728f676
+      size: 222
+    - path: data/raw/data.parquet
+      hash: md5
+      md5: 69f8e2d950d29dc34ce8b1ce944c637c
+      size: 9853
+    - path: scripts/plot_data.m
+      hash: md5
+      md5: ba7e2fcc376bc1f4b17fca546082cf7b
+      size: 148
+    outs:
+    - path: .calkit/detected-inputs/plot-data.json
+      hash: md5
+      md5: 811679c61f2e813bcbe4c99641ff96b6
+      size: 50
+  analyze-data/detect-inputs:
+    cmd: calkit detect-inputs analyze-data --key 65c91b7e179a
+    deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 97b59ed5533263e42c6c0405b728f676
+      size: 222
+    - path: data/raw/data.parquet
+      hash: md5
+      md5: 69f8e2d950d29dc34ce8b1ce944c637c
+      size: 9853
+    - path: scripts/analyze_data.m
+      hash: md5
+      md5: 7c83973aae60000303bbc6811e3a1d60
+      size: 1104
+    outs:
+    - path: .calkit/detected-inputs/analyze-data.json
+      hash: md5
+      md5: 811679c61f2e813bcbe4c99641ff96b6
+      size: 50

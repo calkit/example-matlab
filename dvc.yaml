@@ -1,8 +1,21 @@
 stages:
+  collect-data/detect-inputs:
+    cmd: calkit detect-inputs collect-data --key eb418b03a8ac
+    deps:
+      - scripts/collect_data.m
+      - .calkit/env-locks/matlab.json
+      - src/myfunction.m
+    outs:
+      - .calkit/detected-inputs/collect-data.json:
+          cache: false
+          persist: false
+    desc: Automatically generated from the 'collect-data/detect-inputs' stage in
+      calkit.yaml. Changes made here will be overwritten.
   collect-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/collect_data.m');"
     deps:
       - scripts/collect_data.m
+      - .calkit/detected-inputs/collect-data.json
       - src/myfunction.m
       - .calkit/env-locks/matlab.json
     outs:
@@ -11,10 +24,23 @@ stages:
           persist: false
     desc: Automatically generated from the 'collect-data' stage in calkit.yaml.
       Changes made here will be overwritten.
+  plot-data/detect-inputs:
+    cmd: calkit detect-inputs plot-data --key 2d3bd9076856
+    deps:
+      - scripts/plot_data.m
+      - .calkit/env-locks/matlab.json
+      - data/raw/data.parquet
+    outs:
+      - .calkit/detected-inputs/plot-data.json:
+          cache: false
+          persist: false
+    desc: Automatically generated from the 'plot-data/detect-inputs' stage in
+      calkit.yaml. Changes made here will be overwritten.
   plot-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/plot_data.m');"
     deps:
       - scripts/plot_data.m
+      - .calkit/detected-inputs/plot-data.json
       - data/raw/data.parquet
       - .calkit/env-locks/matlab.json
     outs:
@@ -23,10 +49,23 @@ stages:
           persist: false
     desc: Automatically generated from the 'plot-data' stage in calkit.yaml.
       Changes made here will be overwritten.
+  analyze-data/detect-inputs:
+    cmd: calkit detect-inputs analyze-data --key 65c91b7e179a
+    deps:
+      - scripts/analyze_data.m
+      - .calkit/env-locks/matlab.json
+      - data/raw/data.parquet
+    outs:
+      - .calkit/detected-inputs/analyze-data.json:
+          cache: false
+          persist: false
+    desc: Automatically generated from the 'analyze-data/detect-inputs' stage in
+      calkit.yaml. Changes made here will be overwritten.
   analyze-data:
     cmd: calkit xenv -n matlab --no-check -- "run('scripts/analyze_data.m');"
     deps:
       - scripts/analyze_data.m
+      - .calkit/detected-inputs/analyze-data.json
       - data/raw/data.parquet
       - .calkit/env-locks/matlab.json
     outs:

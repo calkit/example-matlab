@@ -20,8 +20,7 @@ pipeline:
       kind: matlab-script
       script_path: scripts/collect_data.m
       environment: matlab
-      inputs:
-        - src/myfunction.m
+      detect_inputs: true
       outputs:
         - path: data/raw/data.parquet
           storage: dvc
@@ -29,8 +28,7 @@ pipeline:
       kind: matlab-script
       script_path: scripts/plot_data.m
       environment: matlab
-      inputs:
-        - data/raw/data.parquet
+      detect_inputs: true
       outputs:
         - path: figures/plot.png
           storage: dvc
@@ -38,8 +36,7 @@ pipeline:
       kind: matlab-script
       script_path: scripts/analyze_data.m
       environment: matlab
-      inputs:
-        - data/raw/data.parquet
+      detect_inputs: true
       outputs:
         - path: results/stats.json
           storage: git
