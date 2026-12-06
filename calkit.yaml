@@ -42,8 +42,6 @@ pipeline:
           storage: git
         - path: tables/summary.csv
           storage: git
-        - path: tables/summary.tex
-          storage: git
     build-paper:
       kind: latex
       target_path: paper/main.tex
