@@ -1,0 +1,5 @@
+{
+  "inputs": [
+    "data/raw/data.parquet"
+  ]
+}
