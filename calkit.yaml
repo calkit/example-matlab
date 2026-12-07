@@ -6,8 +6,7 @@ environments:
   matlab:
     kind: matlab
     release: R2025b
-    paths:
-      - src
+    matlab_path: src
     description: MATLAB with the project's functions on the path.
   tex:
     kind: texlive
