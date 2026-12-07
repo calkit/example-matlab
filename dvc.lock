@@ -13,8 +13,12 @@ stages:
       md5: 0b2be6aa89192942ea0e1263f9f7e55c
       size: 384
   plot-data:
-    cmd: matlab -batch "run('scripts/plot_data.m');"
+    cmd: calkit matlab -e matlab scripts/plot_data.m
     deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 8002a9cf1d682446831dae8eb2758eae
+      size: 250
     - path: data/raw/data.parquet
       hash: md5
       md5: 69f8e2d950d29dc34ce8b1ce944c637c
@@ -26,15 +30,19 @@ stages:
     outs:
     - path: figures/plot.png
       hash: md5
-      md5: 5eb557590809f95054078fd7897ed596
-      size: 68396
+      md5: ff2b72b1a288b99aab62f980198558cf
+      size: 68741
   collect-data:
-    cmd: matlab -batch "run('scripts/collect_data.m');"
+    cmd: calkit matlab -e matlab scripts/collect_data.m
     deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 8002a9cf1d682446831dae8eb2758eae
+      size: 250
     - path: scripts/collect_data.m
       hash: md5
-      md5: 698569e0ca9128c52f0dec553a9badd1
-      size: 210
+      md5: 28569484cf1e1d0da9371f20e173f80d
+      size: 190
     - path: src/myfunction.m
       hash: md5
       md5: 84a5dc7525d6297428329a1a79c8ac87
@@ -45,16 +53,78 @@ stages:
       md5: 69f8e2d950d29dc34ce8b1ce944c637c
       size: 9853
   _check_env_matlab:
-    cmd: calkit check matlab-env --name matlab --output .calkit/env-locks/matlab.json
+    cmd: calkit check matlab-env --name matlab --output 
+      .calkit/env-locks/matlab.json
     outs:
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 71c8f7b71fac0c8a028a0b11a25cb685
       size: 806
   _check-env-matlab:
-    cmd: calkit check matlab-env --name matlab --output .calkit/env-locks/matlab.json
+    cmd: calkit check matlab-env --name matlab --output 
+      .calkit/env-locks/matlab.json
     outs:
     - path: .calkit/env-locks/matlab.json
       hash: md5
       md5: 074a6771582255a621b5fda8cb2cc2d3
       size: 5082
+  build-paper:
+    cmd: calkit latex build -e tex --no-check paper/main.tex
+    deps:
+    - path: .calkit/env-locks/tex.json
+      hash: md5
+      md5: 745d22c517e307805a2290a16026c86f
+      size: 21334
+    - path: figures/plot.png
+      hash: md5
+      md5: ff2b72b1a288b99aab62f980198558cf
+      size: 68741
+    - path: paper/_calkit/values.tex
+      hash: md5
+      md5: b09e25c1a0c98be0c5152d740b28d1e3
+      size: 590
+    - path: paper/calkit.sty
+      hash: md5
+      md5: 5c991008f4e6509748c9448b94854680
+      size: 18082
+    - path: paper/main.tex
+      hash: md5
+      md5: bee0bcbf3ca2b74dc31799a4e9ed4381
+      size: 1223
+    - path: results/stats.json
+      hash: md5
+      md5: 9605d0f8c1dd4caf7d021560e17106e2
+      size: 136
+    - path: tables/summary.csv
+      hash: md5
+      md5: 362a920e1fce90b56ac3672484a2cf26
+      size: 100
+    outs:
+    - path: paper/main.pdf
+      hash: md5
+      md5: 05f34062b7563a2ae677d32747dd8fe1
+      size: 128980
+  analyze-data:
+    cmd: calkit matlab -e matlab scripts/analyze_data.m
+    deps:
+    - path: .calkit/env-locks/matlab.json
+      hash: md5
+      md5: 8002a9cf1d682446831dae8eb2758eae
+      size: 250
+    - path: data/raw/data.parquet
+      hash: md5
+      md5: 69f8e2d950d29dc34ce8b1ce944c637c
+      size: 9853
+    - path: scripts/analyze_data.m
+      hash: md5
+      md5: a8ffde9c47c01f2d33d4d0469a64f23a
+      size: 718
+    outs:
+    - path: results/stats.json
+      hash: md5
+      md5: 9605d0f8c1dd4caf7d021560e17106e2
+      size: 136
+    - path: tables/summary.csv
+      hash: md5
+      md5: 362a920e1fce90b56ac3672484a2cf26
+      size: 100

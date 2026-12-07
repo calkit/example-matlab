@@ -2,20 +2,23 @@ title: MATLAB example
 description: >
   This project shows how to incorporate MATLAB into a reproducible
   research project.
-# environments:
-#   matlab:
-#     kind: matlab
-#     version: R2024b
-#     products:
-#       - Statistics_and_Machine_Learning_Toolbox
-#       - Parallel_Computing_Toolbox
+environments:
+  matlab:
+    kind: matlab
+    release: R2025b
+    add_path: src
+    description: MATLAB with the project's functions on the path.
+  tex:
+    kind: texlive
+    release: 2025
+    description: TeX Live for building the paper.
 
 pipeline:
   stages:
     collect-data:
       kind: matlab-script
       script_path: scripts/collect_data.m
-      environment: _system
+      environment: matlab
       inputs:
         - src/myfunction.m
       outputs:
@@ -24,12 +27,27 @@ pipeline:
     plot-data:
       kind: matlab-script
       script_path: scripts/plot_data.m
-      environment: _system
+      environment: matlab
       inputs:
         - data/raw/data.parquet
       outputs:
         - path: figures/plot.png
           storage: dvc
+    analyze-data:
+      kind: matlab-script
+      script_path: scripts/analyze_data.m
+      environment: matlab
+      inputs:
+        - data/raw/data.parquet
+      outputs:
+        - path: results/stats.json
+          storage: git
+        - path: tables/summary.csv
+          storage: git
+    build-paper:
+      kind: latex
+      target_path: paper/main.tex
+      environment: tex
 
 datasets:
   - path: data/raw/data.parquet
@@ -43,5 +61,19 @@ figures:
     description: The plot.
     stage: plot-data
 
+tables:
+  - path: tables/summary.csv
+    title: Samples by voltage range
+    description: How many samples fall in each voltage range.
+    stage: analyze-data
+
+publications:
+  - path: paper/main.pdf
+    kind: journal-article
+    title: Voltage measurements
+    description: A short paper presenting the plot.
+    stage: build-paper
+
 showcase:
   - figure: figures/plot.png
+  - publication: paper/main.pdf

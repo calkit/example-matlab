@@ -1,23 +1,54 @@
 stages:
   collect-data:
-    cmd: matlab -batch "run('scripts/collect_data.m');"
+    cmd: calkit matlab -e matlab scripts/collect_data.m
     deps:
       - scripts/collect_data.m
       - src/myfunction.m
+      - .calkit/env-locks/matlab.json
     outs:
       - data/raw/data.parquet:
           cache: true
           persist: false
-    desc: Automatically generated from the 'collect-data' stage in 
-      calkit.yaml. Changes made here will be overwritten.
+    desc: Automatically generated from the 'collect-data' stage in calkit.yaml.
+      Changes made here will be overwritten.
   plot-data:
-    cmd: matlab -batch "run('scripts/plot_data.m');"
+    cmd: calkit matlab -e matlab scripts/plot_data.m
     deps:
       - scripts/plot_data.m
       - data/raw/data.parquet
+      - .calkit/env-locks/matlab.json
     outs:
       - figures/plot.png:
           cache: true
           persist: false
-    desc: Automatically generated from the 'plot-data' stage in 
-      calkit.yaml. Changes made here will be overwritten.
+    desc: Automatically generated from the 'plot-data' stage in calkit.yaml.
+      Changes made here will be overwritten.
+  analyze-data:
+    cmd: calkit matlab -e matlab scripts/analyze_data.m
+    deps:
+      - scripts/analyze_data.m
+      - data/raw/data.parquet
+      - .calkit/env-locks/matlab.json
+    outs:
+      - results/stats.json:
+          cache: false
+          persist: false
+      - tables/summary.csv:
+          cache: false
+          persist: false
+    desc: Automatically generated from the 'analyze-data' stage in calkit.yaml.
+      Changes made here will be overwritten.
+  build-paper:
+    cmd: calkit latex build -e tex --no-check paper/main.tex
+    deps:
+      - paper/main.tex
+      - .calkit/env-locks/tex.json
+      - results/stats.json
+      - figures/plot.png
+      - tables/summary.csv
+      - paper/calkit.sty
+      - paper/_calkit/values.tex
+    outs:
+      - paper/main.pdf
+    desc: Automatically generated from the 'build-paper' stage in calkit.yaml.
+      Changes made here will be overwritten.
