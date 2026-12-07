@@ -13,12 +13,12 @@ stages:
       md5: 0b2be6aa89192942ea0e1263f9f7e55c
       size: 384
   plot-data:
-    cmd: calkit matlab -e matlab --no-check scripts/plot_data.m
+    cmd: calkit matlab -e matlab scripts/plot_data.m
     deps:
     - path: .calkit/env-locks/matlab.json
       hash: md5
-      md5: 881b7cfb347e710077f99ae4c6e93729
-      size: 253
+      md5: 8002a9cf1d682446831dae8eb2758eae
+      size: 250
     - path: data/raw/data.parquet
       hash: md5
       md5: 69f8e2d950d29dc34ce8b1ce944c637c
@@ -30,15 +30,15 @@ stages:
     outs:
     - path: figures/plot.png
       hash: md5
-      md5: 3d2ad1dae739ad887711e18e5c5c8ac6
-      size: 68446
+      md5: ff2b72b1a288b99aab62f980198558cf
+      size: 68741
   collect-data:
-    cmd: calkit matlab -e matlab --no-check scripts/collect_data.m
+    cmd: calkit matlab -e matlab scripts/collect_data.m
     deps:
     - path: .calkit/env-locks/matlab.json
       hash: md5
-      md5: 881b7cfb347e710077f99ae4c6e93729
-      size: 253
+      md5: 8002a9cf1d682446831dae8eb2758eae
+      size: 250
     - path: scripts/collect_data.m
       hash: md5
       md5: 28569484cf1e1d0da9371f20e173f80d
@@ -77,8 +77,8 @@ stages:
       size: 21334
     - path: figures/plot.png
       hash: md5
-      md5: 3d2ad1dae739ad887711e18e5c5c8ac6
-      size: 68446
+      md5: ff2b72b1a288b99aab62f980198558cf
+      size: 68741
     - path: paper/_calkit/values.tex
       hash: md5
       md5: b09e25c1a0c98be0c5152d740b28d1e3
@@ -102,15 +102,15 @@ stages:
     outs:
     - path: paper/main.pdf
       hash: md5
-      md5: 9441b39ec4dfcca4bc10beb32750841e
-      size: 128686
+      md5: 05f34062b7563a2ae677d32747dd8fe1
+      size: 128980
   analyze-data:
-    cmd: calkit matlab -e matlab --no-check scripts/analyze_data.m
+    cmd: calkit matlab -e matlab scripts/analyze_data.m
     deps:
     - path: .calkit/env-locks/matlab.json
       hash: md5
-      md5: 881b7cfb347e710077f99ae4c6e93729
-      size: 253
+      md5: 8002a9cf1d682446831dae8eb2758eae
+      size: 250
     - path: data/raw/data.parquet
       hash: md5
       md5: 69f8e2d950d29dc34ce8b1ce944c637c

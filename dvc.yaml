@@ -1,6 +1,6 @@
 stages:
   collect-data:
-    cmd: calkit matlab -e matlab --no-check scripts/collect_data.m
+    cmd: calkit matlab -e matlab scripts/collect_data.m
     deps:
       - scripts/collect_data.m
       - src/myfunction.m
@@ -12,7 +12,7 @@ stages:
     desc: Automatically generated from the 'collect-data' stage in calkit.yaml.
       Changes made here will be overwritten.
   plot-data:
-    cmd: calkit matlab -e matlab --no-check scripts/plot_data.m
+    cmd: calkit matlab -e matlab scripts/plot_data.m
     deps:
       - scripts/plot_data.m
       - data/raw/data.parquet
@@ -24,7 +24,7 @@ stages:
     desc: Automatically generated from the 'plot-data' stage in calkit.yaml.
       Changes made here will be overwritten.
   analyze-data:
-    cmd: calkit matlab -e matlab --no-check scripts/analyze_data.m
+    cmd: calkit matlab -e matlab scripts/analyze_data.m
     deps:
       - scripts/analyze_data.m
       - data/raw/data.parquet
