@@ -1,13 +1,13 @@
 {
-  "lock_format": 1,
-  "matlab_path": [
+  "add_path": [
     {
       "path": "src",
       "recursive": true
     }
   ],
+  "lock_format": 1,
   "packages": [],
   "products": [],
   "release": "R2025b",
-  "spec_hash": "sha256:2bd1439f57e9e802218bc059b5f70d470bd3fb885dcb36697669a2812afd7ab3"
+  "spec_hash": "sha256:af6227922f9c1c0be471f993467b886c4f7395b4673d4cb3260df6c596d1b16b"
 }
